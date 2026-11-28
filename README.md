@@ -8,7 +8,7 @@ interaction with an Artificial Neural Network. It also flags customers who are l
 
 | | |
 |---|---|
-| Live app | https://huggingface.co/spaces/pranatipradhan123/DeepCSAT |
+| Live app | https://pranatipradhan123-deepcsat.hf.space |
 | Notebook | [`notebooks/CSAT_ANN_Shopzilla.ipynb`](notebooks/CSAT_ANN_Shopzilla.ipynb) |
 | App | [`app/streamlit_app.py`](app/streamlit_app.py) |
 
