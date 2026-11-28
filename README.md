@@ -108,8 +108,12 @@ The app has three tabs:
 - **Model & insights:** metrics and charts.
 
 ## Online deployment (Hugging Face Spaces, free CPU)
-`deploy/Dockerfile` is the whole Space: it uses Python 3.12, clones this repo, installs `requirements.txt` and
-starts Streamlit on port 7860. To update the live app, push to GitHub and use **Factory rebuild** on the Space.
+The `space/` folder is the whole Space: `app.py` (a Gradio version of the app), `requirements.txt` and a
+`README.md` with the Space settings (Gradio SDK, Python 3.12). When the Space starts, `app.py` downloads the
+trained model and `src/` from this GitHub repo, so the Space stays small. To update the live app, push to
+GitHub and **restart** the Space. `deploy/Dockerfile` is an alternative for Docker hosts.
+
+Run the Gradio app locally with `python space/app.py`, which opens http://localhost:7860.
 
 ## Run it locally
 ```bash
