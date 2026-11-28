@@ -1,4 +1,4 @@
-# Shopzilla CSAT Prediction with a Deep Learning ANN
+# DeepCSAT: E-commerce Customer Satisfaction Score Prediction
 
 This project predicts the **Customer Satisfaction (CSAT) score (1–5)** for an e-commerce customer-service
 interaction with an Artificial Neural Network. It also flags customers who are likely to be

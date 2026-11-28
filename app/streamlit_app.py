@@ -19,7 +19,7 @@ sys.path.append(str(ROOT))
 from src.features import clean, engineer, to_model_inputs  # noqa: E402
 from src.model import expected_score, make_dataset  # noqa: E402
 
-st.set_page_config(page_title="Shopzilla CSAT Predictor", page_icon="⭐", layout="wide")
+st.set_page_config(page_title="DeepCSAT", page_icon="⭐", layout="wide")
 
 
 @st.cache_resource
@@ -67,7 +67,7 @@ opts = load_options()
 THRESHOLD = metrics["risk_threshold"]
 ann = metrics["ANN (multi-input, embeddings)"]
 
-st.title("⭐ Shopzilla CSAT Predictor")
+st.title("⭐ DeepCSAT: E-commerce CSAT Prediction")
 st.caption(
     "Deep-learning ANN that predicts a customer's satisfaction score (1–5) from a support interaction "
     "and flags customers at risk of being dissatisfied (CSAT ≤ 2)."
