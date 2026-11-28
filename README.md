@@ -107,6 +107,10 @@ The app has three tabs:
 - **Score a CSV:** score many interactions at once, sort them by risk and download the predictions.
 - **Model & insights:** metrics and charts.
 
+## Online deployment (Hugging Face Spaces, free CPU)
+`deploy/Dockerfile` is the whole Space: it uses Python 3.12, clones this repo, installs `requirements.txt` and
+starts Streamlit on port 7860. To update the live app, push to GitHub and use **Factory rebuild** on the Space.
+
 ## Run it locally
 ```bash
 git clone <this repo> && cd csat-ann
