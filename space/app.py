@@ -17,6 +17,16 @@ import gradio as gr
 import numpy as np
 import pandas as pd
 
+try:  # ZeroGPU Spaces refuse to start without one @spaces.GPU function.
+    import spaces
+
+    @spaces.GPU
+    def _zerogpu_check() -> str:
+        """Unused: the model is small and runs on CPU. Exists only for ZeroGPU."""
+        return "ok"
+except ImportError:  # CPU Spaces and local runs don't have the package.
+    pass
+
 REPO_RAW = "https://raw.githubusercontent.com/pranatipradhanwork-alt/DeepCSAT-Ecommerce-CSAT-Prediction/main"
 NEEDED = [
     "src/__init__.py", "src/features.py", "src/model.py",
